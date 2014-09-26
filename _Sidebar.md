@@ -12,3 +12,4 @@
 5. Support
   1. [Report Issue](https://github.com/oharaandrew314/TinkerTime/wiki/Report-an-Issue)
   2. [Known issues](https://github.com/oharaandrew314/TinkerTime/wiki/Known-Issues)
+6. [How Can I Help?](https://github.com/oharaandrew314/TinkerTime/wiki/How-Can-I-Help%3F)
