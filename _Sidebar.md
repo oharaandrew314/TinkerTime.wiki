@@ -1,0 +1,10 @@
+1. Getting Started
+  1. [Downloding and Running](https://github.com/oharaandrew314/TinkerTime/wiki/Downloading-and-Running)
+  2. [Adding a Mod](https://github.com/oharaandrew314/TinkerTime/wiki/Adding-a-Mod-to-Tinker-Time)
+  3. [Enable/Disable Mods](https://github.com/oharaandrew314/TinkerTime/wiki/Enabling-and-Disabling-Mods)
+2. Important Functions
+  1. [Updating Mods](https://github.com/oharaandrew314/TinkerTime/wiki/Updating-Mods)
+  2. [Updating Tinker Time](https://github.com/oharaandrew314/TinkerTime/wiki/Update-Tinker-Time)
+  3. [Module Manager](https://github.com/oharaandrew314/TinkerTime/wiki/Module-Manager-Integration)
+3. Advanced Functions
+  1. [Multiple KSP Installations](https://github.com/oharaandrew314/TinkerTime/wiki/Selecting-another-KSP-Installation)
