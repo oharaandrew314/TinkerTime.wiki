@@ -9,3 +9,6 @@
   3. [Module Manager](https://github.com/oharaandrew314/TinkerTime/wiki/Module-Manager-Integration)
 4. Advanced Functions
   1. [Multiple KSP Installations](https://github.com/oharaandrew314/TinkerTime/wiki/Selecting-another-KSP-Installation)
+5. Support
+  1. [Report Issue](https://github.com/oharaandrew314/TinkerTime/wiki/Report-an-Issue)
+  2. [Known issues](https://github.com/oharaandrew314/TinkerTime/wiki/Known-Issues)
