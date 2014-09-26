@@ -1,3 +1,3 @@
 Welcome to the TinkerTime wiki!
 
-1. [Getting Started](https://github.com/oharaandrew314/TinkerTime/wiki/Getting-Started)
+1. [Downloading and Running](https://github.com/oharaandrew314/TinkerTime/wiki/Downloading-and-Running)
