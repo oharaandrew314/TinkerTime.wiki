@@ -2,6 +2,6 @@ You can see in the image below how two mods are enabled, and the third is disabl
 
 ![Mod List](http://i.imgur.com/iL6ERBC.png)
 
-In order to enable or disable a mod:
+###To enable or disable a mod:
 1. Just double-click on a Mod
 2. Wait for the Progress below to finish
