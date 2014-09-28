@@ -1,3 +1,8 @@
 ### Mod Incompatibilities
 
+#### Complete Incompatibility
 - Astronomer's Visual Pack V3 BETA (Due to non-standard file layout)
+
+
+#### Minor Incompatibility
+- EVE and FAR (They release two different versions on the same page, so Tinker Time may install either)
