@@ -5,4 +5,4 @@
 
 
 #### Minor Incompatibility
-- EVE and FAR (They release two different versions on the same page, so Tinker Time may install either)
+- EVE and FAR/NEAR (They release two different versions on the same page, so Tinker Time may install either)
