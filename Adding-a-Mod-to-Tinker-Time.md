@@ -1,5 +1,7 @@
 Tinker Time does not manage your existing mods for KSP.  It downloads the zip files, and manages enabling and disabling the mods from your mod library to your KSP installation.
 
+###Adding an Updateable Mod from a mod repository (Curse, KerbalStuff, etc.)
+
 1. Find a Mod from Curse or Github
 [![Curse Mod](http://i.imgur.com/dDmxeUEs.png)](http://imgur.com/wOqSKzI)
 [![Github Mod](http://i.imgur.com/ygxffpas.png)](http://imgur.com/TAm96Fi)
@@ -9,3 +11,8 @@ Tinker Time does not manage your existing mods for KSP.  It downloads the zip fi
 [![Paste Mod Page URL](http://i.imgur.com/yjR6mgZs.png)](http://i.imgur.com/yjR6mgZs.png)
 4. Click OK
 5. Wait for your Mod to download [![Progress Bar](http://i.imgur.com/yGkszMrs.png)](http://imgur.com/yGkszMr)
+
+###Adding a Local Mod Zip
+
+1. Click the "Add Mod from Zip File" option, and select the zip file to add
+![](http://i.imgur.com/TIlta7p.png)
