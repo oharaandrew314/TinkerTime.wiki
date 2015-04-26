@@ -2,6 +2,7 @@
 
 #### Complete Incompatibility
 - Astronomer's Visual Pack V3 BETA (Due to non-standard file layout)
+- KW Rocketry is incompatible due to zip file inspection errors
 
 
 #### Minor Incompatibility
