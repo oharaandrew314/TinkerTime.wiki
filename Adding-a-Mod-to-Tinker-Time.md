@@ -2,8 +2,8 @@
 
 1. Find a Mod from KerbalStuff, Curse, or Github
 2. Copy the URL of the mod page
-3. Open the "Add Mod" Dialog and enter the URL of your mod page
-![Open "Add Mod" Window](http://i.imgur.com/bUK9hij.png)
+3. Open the "Add Mod" Dialog and enter the URL of your mod page ![Open "Add Mod" Window](http://i.imgur.com/bUK9hij.png)
+  - e.g. https://kerbalstuff.com/mod/67/KW_Rocketry
 4. Wait for your Mod to download ![Progress Bar](http://i.imgur.com/bnBapRW.png)
 
 ###Adding a Local Mod Zip
