@@ -7,7 +7,6 @@ It is always a good idea to update to the latest version of a Mod.
 3. Mods with an Update Available will have a yellow arrow next to them
 4. Update the mods you wish to
 
-![Checking for Updates](http://i.imgur.com/3i679QX.png)
 ![Updates are Available](http://i.imgur.com/HYVk2Mm.png)
 
 ### Updating a Specific Mod
