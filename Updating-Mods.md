@@ -18,4 +18,4 @@ It is always a good idea to update to the latest version of a Mod.
 
 ### Updating All Mods
 
-1. Go to: Update > Update All
+1. Go to: Updates > Update All
