@@ -1,18 +1,10 @@
 You should always run the latest stable version of Tinker Time to get new features and improvements.
 
 ### Automatic Update
-You can automatically download updates from Tinker Time itself!
-
-1. Go to: Update > Update Tinker Time 
-2. You will see the Update Window 
-3. Click "Check for Updates" to check for the latest version
-4. If you want to download that version, click "Update"
-5. Tinker Time will use your Browser to download the latest version for you
-6. Delete your old .jar file and use the new one
-
-![Go to: Update > Update Tinker Time](http://i.imgur.com/RW1Mdye.png)
-![Updater Window](http://i.imgur.com/aBhx0PS.png)
-
+- TinkerTime will automatically check for updates by default
+- You can Verify this is set by clicking ![Config Button](http://i.imgur.com/6zgfJkT.png) and checking "Check for App Updates on Startup"
 
 ### Manual Update
-See the [Download and Run Article](https://github.com/oharaandrew314/TinkerTime/wiki/Downloading-and-Running)
+- Go to Updates > Check for TinkerTime Update
+- If an update is available, you will be presented with the update dialog
+  - Otherwise, nothing will happen
