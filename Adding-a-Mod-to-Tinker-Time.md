@@ -1,5 +1,3 @@
-Tinker Time does not manage your existing mods for KSP.  It downloads the zip files, and manages enabling and disabling the mods from your mod library to your KSP installation.
-
 ###Adding an Updateable Mod from a mod repository (Curse, KerbalStuff, etc.)
 
 1. Find a Mod from Curse or Github
