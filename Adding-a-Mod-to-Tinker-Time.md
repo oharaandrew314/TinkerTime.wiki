@@ -3,8 +3,7 @@
 1. Find a Mod from KerbalStuff, Curse, or Github
 2. Copy the URL of the mod page
 3. Open the "Add Mod" Dialog in Tinker Time and paste the URL
-[![Open "Add Mod" Window](http://i.imgur.com/FyG7Sos.png)](http://i.imgur.com/FyG7Sos.png)
-[![Paste Mod Page URL](http://i.imgur.com/yjR6mgZs.png)](http://i.imgur.com/yjR6mgZs.png)
+[![Open "Add Mod" Window](http://i.imgur.com/bUK9hij.png)](http://i.imgur.com/bUK9hij.png)
 4. Click OK
 5. Wait for your Mod to download [![Progress Bar](http://i.imgur.com/yGkszMrs.png)](http://imgur.com/yGkszMr)
 
