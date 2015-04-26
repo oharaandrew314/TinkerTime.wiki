@@ -2,7 +2,7 @@ It is always a good idea to update to the latest version of a Mod.
 
 ### Checking for Updates
 
-1. Click: Update > Check for Updates
+1. Click ![Check for Updates](http://i.imgur.com/AFY7Szq.png)
 2. Wait for the task to finish
 3. Mods with an Update Available will have a yellow arrow next to them
 4. Update the mods you wish to
