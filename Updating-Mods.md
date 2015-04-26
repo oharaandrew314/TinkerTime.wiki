@@ -15,7 +15,6 @@ It is always a good idea to update to the latest version of a Mod.
 1. Select the Mod in the Mod List
 2. Click ![Update Mod](http://i.imgur.com/HjqxKf0.png)
 
-![Update Menu](http://i.imgur.com/3K6zP7i.png)
 
 ### Updating All Mods
 
