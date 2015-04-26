@@ -1,4 +1,4 @@
-###Adding an Updateable Mod from a mod repository (Curse, KerbalStuff, etc.)
+###Adding an Updateable Mod from a mod hosting repository
 
 1. Find a Mod from KerbalStuff, Curse, or Github
 2. Copy the URL of the mod page
