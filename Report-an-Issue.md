@@ -5,7 +5,7 @@ If you would like to report an issue with Tinker Time, then please contact me at
 - Feature Requests
 
 ### Sending me your StackTrace
- Aside from giving me the steps to reproduce your problem, sending me your stacktrace is very useful.  If TinkerTime does not give you a dialog with a link to the exception, then you must run TinkerTime in a console to get it.
+ In addition to giving me the steps to reproduce your problem, sending me your stacktrace is very useful.  If TinkerTime does not give you a dialog with a link to the exception, then you must run TinkerTime in a console to get it.
 
 1. Copy `TinkerTime.jar` to your desktop
 2. Run Command Prompt (Windows), or Terminal (OSX and Linux)
